@@ -1,3 +1,4 @@
+https://time-capsule-two-woad.vercel.app/
 # Time Capsule
 
 A single-page MERN app for one message sealed on 8 December 2026 and scheduled to open at midnight on 1 January 2036 in India.
